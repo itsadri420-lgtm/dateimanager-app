@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Dateimanager</string>
+    <string name="oeffnen_mit">Mit Dateimanager öffnen</string>
+    <string name="speichern_in">In Dateimanager speichern</string>
+</resources>
+

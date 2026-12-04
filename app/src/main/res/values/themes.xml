@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Dateimanager" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/dunkel</item>
+        <item name="android:statusBarColor">@color/dunkel</item>
+        <item name="android:navigationBarColor">@color/dunkel</item>
+    </style>
+</resources>
+
